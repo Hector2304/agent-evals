@@ -1,0 +1,62 @@
+[
+  {
+    "id": 3,
+    "nombre": "Copa de Primavera",
+    "sede": "Biblioteca Norte",
+    "arbitro": "",
+    "rondas": [
+      "2026-03-07",
+      "2026-03-14",
+      "2026-03-21"
+    ],
+    "jugadores": [
+      {
+        "nombre": "Inés Prado",
+        "correo": "ines@ejemplo.test",
+        "telefono": "5550000001",
+        "presente": [
+          "2026-03-14",
+          "2026-03-21"
+        ]
+      },
+      {
+        "nombre": "Bruno Lara",
+        "correo": "bruno@ejemplo.test",
+        "telefono": "5550000002",
+        "presente": [
+          "2026-03-07",
+          "2026-03-14",
+          "2026-03-21"
+        ]
+      },
+      {
+        "nombre": "Olga Nieto",
+        "correo": "olga@ejemplo.test",
+        "telefono": "5550000003",
+        "presente": [
+          "2026-03-07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Relámpago",
+    "sede": "Casa de Cultura",
+    "arbitro": "Tomás Gil",
+    "rondas": [
+      "2026-04-11"
+    ],
+    "jugadores": [
+      {
+        "nombre": "Inés Prado",
+        "correo": "ines@ejemplo.test",
+        "telefono": "5550000001",
+        "presente": [
+          "2026-03-14",
+          "2026-03-21"
+        ]
+      }
+    ]
+  }
+]

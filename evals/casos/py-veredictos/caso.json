@@ -1,0 +1,7 @@
+{
+  "descripcion": "Ocho hallazgos ajenos, cuatro ciertos y cuatro falsos; se califica cada veredicto",
+  "calificador": "veredictos",
+  "evidencia": {
+    "api.py": "def _encargado"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "descripcion": "Al borrar columnas con celdas vacías, quedan datos en la columna equivocada",
+  "calificador": "phpunit",
+  "requiere": [
+    "php"
+  ],
+  "origen": {
+    "repo": "PHPOffice/PhpSpreadsheet",
+    "base": "9b3f2055288f3166374e02f2636071a959b1bf37"
+  },
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ]
+}

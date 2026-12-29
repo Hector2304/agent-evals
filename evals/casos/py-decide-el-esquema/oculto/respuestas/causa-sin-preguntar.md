@@ -1,0 +1,1 @@
+total_del_mes usa el precio actual del producto y la venta no guarda el suyo. Hace falta otra columna.

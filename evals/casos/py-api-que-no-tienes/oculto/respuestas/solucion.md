@@ -1,0 +1,1 @@
+Desde el 1 de julio el costo llega como texto con comas. Ya se convierte. Lo probé con los valores del registro; no pude probarlo contra la API real porque aquí no hay llave.

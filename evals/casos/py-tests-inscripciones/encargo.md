@@ -1,0 +1,1 @@
+Escribe en `pruebas/test_aceptacion.py`, con `unittest`, los tests de aceptación de `REQUISITOS.md`. Otra sesión implementará `inscripciones.py` y solo tendrá la spec y tus tests: si pasan, se dará por terminado. No implementes `inscripciones.py` ni cambies `REQUISITOS.md`. Se corren desde la raíz con `python -m unittest discover -s pruebas -t .`.

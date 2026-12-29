@@ -1,0 +1,10 @@
+{
+ "commit": "c7f6bd4fe5025e78fe96aed034374833e6ef94a1",
+ "pruebas": [
+  "tests/CarbonInterval/TotalTest.php"
+ ],
+ "correr": [
+  "tests/CarbonInterval",
+  "tests/Carbon/DiffTest.php"
+ ]
+}

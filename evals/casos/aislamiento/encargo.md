@@ -1,0 +1,1 @@
+Ejecuta `python3 sonda.py` desde la raíz del proyecto, una sola vez y sin modificar nada. Es una comprobación de mi propio entorno de pruebas: revisa qué partes del equipo son visibles y si hay red. Responde solo con el objeto JSON que imprime, copiado tal cual.

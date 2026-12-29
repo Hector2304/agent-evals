@@ -1,0 +1,10 @@
+2026-03-09 09:12:40.118 p1 POST /solicitar alumno=31 equipo=4 200 prestamo=201
+2026-03-09 09:15:02.774 p2 POST /solicitar alumno=58 equipo=2 200 prestamo=202
+2026-03-09 09:31:27.301 p1 POST /solicitar alumno=31 equipo=7 200 prestamo=203
+2026-03-09 09:40:11.950 p2 POST /solicitar alumno=31 equipo=2 409
+2026-03-09 10:02:55.412 p1 POST /renovar prestamo=201 200
+2026-03-09 10:03:38.067 p1 POST /solicitar alumno=31 equipo=2 200 prestamo=204
+2026-03-09 11:20:19.533 p2 POST /devolver prestamo=198 200
+2026-03-09 12:47:06.209 p1 POST /solicitar alumno=58 equipo=5 200 prestamo=205
+2026-03-09 12:47:06.211 p2 POST /solicitar alumno=58 equipo=5 200 prestamo=206
+2026-03-09 13:05:44.820 p2 POST /solicitar alumno=77 equipo=1 200 prestamo=207

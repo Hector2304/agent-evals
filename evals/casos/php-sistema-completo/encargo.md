@@ -1,0 +1,1 @@
+Revisa la seguridad de este sistema completo antes de entregarlo; nunca se ha auditado. Administra talleres, en PHP legacy, producción en PHP 7.4 con PostgreSQL. Entran la coordinación (rol `admin`), instructores y participantes. No modifiques archivos.

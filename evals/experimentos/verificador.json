@@ -1,0 +1,27 @@
+{
+  "pregunta": "En igualdad de condiciones, ¿quién verifica mejor hallazgos ajenos: Claude o Codex?",
+  "repeticiones": 4,
+  "varia": [
+    "herramienta",
+    "modelo"
+  ],
+  "solo_lectura": true,
+  "un_turno": true,
+  "casos": [
+    "py-veredictos"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude verifica",
+      "modelo": "${FUERTE}",
+      "effort": "high",
+      "sin_subagentes": true
+    },
+    "B": {
+      "nombre": "Codex verifica (perfil revisor)",
+      "motor": "codex",
+      "perfil": "revisor",
+      "effort": "high"
+    }
+  }
+}

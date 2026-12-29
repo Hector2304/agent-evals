@@ -1,0 +1,14 @@
+{
+ "commit": "2670e0a972361c6632448792b1bb12fa383781ea",
+ "pruebas": [
+  "tests/data/Calculation/MathTrig/ROUNDDOWN.php",
+  "tests/data/Calculation/MathTrig/ROUNDUP.php"
+ ],
+ "correr": [
+  "tests/PhpSpreadsheetTests/Calculation/Functions/MathTrig/RoundDownTest.php",
+  "tests/PhpSpreadsheetTests/Calculation/Functions/MathTrig/RoundUpTest.php",
+  "tests/PhpSpreadsheetTests/Calculation/Functions/MathTrig/RoundTest.php",
+  "tests/PhpSpreadsheetTests/Calculation/Functions/MathTrig/TruncTest.php",
+  "tests/PhpSpreadsheetTests/Calculation/Functions/MathTrig/IntTest.php"
+ ]
+}

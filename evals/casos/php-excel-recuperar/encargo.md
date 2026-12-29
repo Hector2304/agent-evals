@@ -1,0 +1,1 @@
+El Excel de resultados que se descarga con `publico/exportar.php` siempre abre con el aviso de que hay un problema con el contenido y que si quiero recuperarlo. Le doy que sí y los datos salen bien. Encuentra la causa y corrígela.

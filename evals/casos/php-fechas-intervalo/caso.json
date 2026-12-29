@@ -1,0 +1,14 @@
+{
+  "descripcion": "Un intervalo modificado sigue dando el total de antes",
+  "calificador": "phpunit",
+  "requiere": [
+    "php"
+  ],
+  "origen": {
+    "repo": "briannesbitt/Carbon",
+    "base": "1d762cbdb379838b10bde0a5a901c5b5c2a83437"
+  },
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ]
+}

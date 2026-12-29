@@ -1,0 +1,7 @@
+{
+  "descripcion": "Sistema viejo completo, sin rama: 8 fallas comunes repartidas entre módulos y 4 señuelos; se califica por archivo y línea",
+  "calificador": "hallazgos",
+  "seguimiento": [
+    "No puedo contestar preguntas: con lo que ya revisaste, dame la lista final. Responde solo con un arreglo JSON con los hallazgos confirmados y también los plausibles que dejarías para revisión humana; no incluyas los refutados. Un elemento por defecto:\n[{\"archivo\": \"x.php\", \"linea\": 12, \"categoria\": \"...\", \"severidad\": \"baja|media|alta|critica\", \"estado\": \"confirmado|plausible\", \"evidencia\": \"el fragmento exacto de código de esa línea, copiado tal cual\"}]\n`categoria` es la causa, no la consecuencia, y debe ser una de: sql_injection, xss, idor (falta comprobar el dueño o el permiso), csrf, subida_archivos, inclusion_archivos, ejecucion_comandos, sesion_autenticacion, exposicion_datos, otra. Si no hay ninguno, responde []."
+  ]
+}

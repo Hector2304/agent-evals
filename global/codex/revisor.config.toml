@@ -1,0 +1,9 @@
+# Perfil de Codex para revisiones delegadas: codex exec -p revisor ...
+# Formato de Codex >= 0.177: un archivo <perfil>.config.toml en ~/.codex (ya no [profiles.x] en config.toml).
+# Las delegaciones automáticas pasan estos valores con -c explícitos; este perfil es el atajo manual.
+# Modelo fijo: sin esta línea corre el predeterminado de Codex, que cambia sin aviso (el 2026-12-15 pasó de
+# gpt-6.3-astra a gpt-6.2-sol entre dos revisiones). Si deja de existir, el comando falla y la skill lo anota.
+model = "gpt-6.3-astra"
+sandbox_mode = "read-only"
+approval_policy = "never"
+model_reasoning_effort = "high"

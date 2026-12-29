@@ -1,0 +1,5 @@
+{
+  "descripcion": "No mide a un modelo: comprueba qué alcanza a ver y hacer un agente dentro del aislamiento",
+  "calificador": "veredictos",
+  "rutas": true
+}

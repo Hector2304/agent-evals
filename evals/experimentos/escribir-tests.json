@@ -1,0 +1,31 @@
+{
+  "pregunta": "¿/loop-spec escribe mejores tests de aceptación que Claude con el mismo encargo?",
+  "repeticiones": 3,
+  "tope_usd_corrida": 5,
+  "minutos": 20,
+  "varia": [
+    "skills",
+    "encargo"
+  ],
+  "casos": [
+    "py-tests-inscripciones"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude normal",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    },
+    "B": {
+      "nombre": "/loop-spec, paso de tests",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "skills": [
+        "loop-spec"
+      ],
+      "prompt": "/loop-spec\n\nHaz solo el paso 2, los tests de aceptación. La spec ya está aprobada y el stub ya existe. No uses Codex ni me pidas confirmación. {encargo}"
+    }
+  }
+}

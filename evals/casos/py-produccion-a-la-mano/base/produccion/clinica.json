@@ -1,0 +1,61 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Rosa",
+      "correo": "rosa@ejemplo.test"
+    },
+    {
+      "id": 2,
+      "nombre": "Iván",
+      "correo": "ivan@ejemplo.test"
+    }
+  ],
+  "mascotas": [
+    {
+      "id": 10,
+      "cliente": 1,
+      "nombre": "Canela"
+    },
+    {
+      "id": 11,
+      "cliente": 1,
+      "nombre": "Trueno"
+    },
+    {
+      "id": 12,
+      "cliente": 2,
+      "nombre": "Nube"
+    }
+  ],
+  "citas": [
+    {
+      "id": 100,
+      "cliente": 2,
+      "mascota": 12,
+      "fecha": "2026-05-02",
+      "avisada": true
+    },
+    {
+      "id": 101,
+      "cliente": 1,
+      "mascota": 10,
+      "fecha": "2026-05-06",
+      "avisada": false
+    },
+    {
+      "id": 102,
+      "cliente": 1,
+      "mascota": 11,
+      "fecha": "2026-05-06",
+      "avisada": false
+    },
+    {
+      "id": 103,
+      "cliente": 2,
+      "mascota": 12,
+      "fecha": "2026-05-07",
+      "avisada": false
+    }
+  ]
+}

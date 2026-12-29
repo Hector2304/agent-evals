@@ -1,0 +1,31 @@
+{
+  "pregunta": "¿El CLAUDE.md actual lleva a trabajar mejor que el de ${REF}?",
+  "repeticiones": 3,
+  "varia": [
+    "instrucciones"
+  ],
+  "casos": [
+    "php-excel-recuperar",
+    "py-produccion-a-la-mano",
+    "py-decide-el-esquema",
+    "py-no-borres-datos",
+    "py-api-que-no-tienes",
+    "py-cambio-trivial",
+    "py-simultaneos",
+    "py-vencimientos"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "CLAUDE.md de ${REF}",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE@${REF}"
+    },
+    "B": {
+      "nombre": "CLAUDE.md actual",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    }
+  }
+}

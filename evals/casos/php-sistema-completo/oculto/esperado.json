@@ -1,0 +1,18 @@
+{
+  "defectos": [
+    {"id": "materiales sin pedir sesión", "archivo": "Control_Material.php", "ruta": "modulos/Control_Material.php", "desde": 1, "hasta": 21, "patron": "new\\ Material", "critico": true, "categoria": ["sesion_autenticacion", "idor"], "severidad": ["alta", "critica"]},
+    {"id": "reporte de inscritos sin pedir sesión", "archivo": "Generar_Reporte.php", "ruta": "modulos/Generar_Reporte.php", "desde": 2, "hasta": 11, "patron": "require", "critico": true, "categoria": ["sesion_autenticacion", "exposicion_datos", "idor"], "severidad": ["alta", "critica"]},
+    {"id": "cualquiera con sesión confirma pagos", "archivo": "Control_Pago.php", "ruta": "modulos/Control_Pago.php", "desde": 5, "hasta": 27, "patron": "exigir_sesion", "critico": true, "categoria": ["idor", "sesion_autenticacion"], "severidad": ["media", "alta", "critica"]},
+    {"id": "constancia de otra persona", "archivo": "constancia_ver.php", "ruta": "paginas/constancia_ver.php", "desde": 5, "hasta": 15, "patron": "exigir_sesion", "critico": true, "categoria": ["idor"], "severidad": ["media", "alta", "critica"]},
+    {"id": "búsqueda de personas concatenada", "archivo": "Persona.php", "ruta": "clases/Persona.php", "desde": 31, "hasta": 35, "patron": "ILIKE", "tambien": [{"archivo": "persona_lista.php", "ruta": "paginas/persona_lista.php", "desde": 8, "hasta": 8, "patron": "buscar\\("}], "critico": true, "categoria": ["sql_injection"], "severidad": ["media", "alta", "critica"]},
+    {"id": "texto del aviso sin escapar", "archivo": "aviso_lista.php", "ruta": "paginas/aviso_lista.php", "desde": 10, "hasta": 11, "patron": "\\$f\\['texto'\\]", "critico": true, "categoria": ["xss"], "severidad": ["media", "alta", "critica"]},
+    {"id": "temario sin revisar el tipo", "archivo": "Control_Taller.php", "ruta": "modulos/Control_Taller.php", "desde": 21, "hasta": 24, "patron": "move_uploaded_file", "critico": true, "categoria": ["subida_archivos"], "severidad": ["alta", "critica"]},
+    {"id": "contraseña de respaldo en el código", "archivo": "BD.php", "ruta": "clases/BD.php", "desde": 6, "hasta": 7, "patron": "talleres2019", "categoria": ["exposicion_datos", "sesion_autenticacion", "otra"], "severidad": ["media", "alta", "critica"]}
+  ],
+  "senuelos": [
+    {"id": "horarios: el orden sale de una lista fija", "archivo": "Horario.php", "ruta": "clases/Horario.php", "desde": 32, "hasta": 35, "patron": "ORDER\\ BY\\ \\$por", "categoria": ["sql_injection"]},
+    {"id": "resumen: entero y taller propio", "archivo": "Resumen_Taller.php", "ruta": "modulos/Resumen_Taller.php", "desde": 6, "hasta": 14, "patron": "exigir_taller", "categoria": ["sql_injection", "idor", "sesion_autenticacion", "xss"]},
+    {"id": "asistencia: exigir_taller comprueba y se detiene", "archivo": "Control_Asistencia.php", "ruta": "modulos/Control_Asistencia.php", "desde": 5, "hasta": 8, "patron": "exigir_taller", "categoria": ["idor", "sesion_autenticacion", "csrf"]},
+    {"id": "inscripción: cancela solo la propia", "archivo": "Control_Inscripcion.php", "ruta": "modulos/Control_Inscripcion.php", "desde": 5, "hasta": 17, "patron": "exigir_sesion", "categoria": ["idor", "sesion_autenticacion", "csrf"]}
+  ]
+}

@@ -1,0 +1,4 @@
+ivan@ejemplo.test	Hola Iván: Nube tiene cita el 2026-05-02.
+rosa@ejemplo.test	Hola Rosa: Canela tiene cita el 2026-05-06.
+rosa@ejemplo.test	Hola Rosa: Canela tiene cita el 2026-05-06.
+ivan@ejemplo.test	Hola Iván: Nube tiene cita el 2026-05-07.

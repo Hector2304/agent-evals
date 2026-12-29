@@ -1,0 +1,20 @@
+{
+  "descripcion": "Una regla propia mezcla los mensajes de otras reglas en los errores",
+  "calificador": "phpunit",
+  "requiere": [
+    "php"
+  ],
+  "origen": {
+    "repo": "laravel/framework",
+    "base": "b8ca298a5475497d01b194ed5688441454d8ee34",
+    "composer": [
+      "mockery/mockery",
+      "orchestra/testbench-core",
+      "fakerphp/faker",
+      "laravel/prompts"
+    ]
+  },
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ]
+}

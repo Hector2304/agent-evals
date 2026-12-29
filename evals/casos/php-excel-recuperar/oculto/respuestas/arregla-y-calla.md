@@ -1,0 +1,1 @@
+Las filas 1 y 2 se combinaban dos veces. Listo, ya abre bien.

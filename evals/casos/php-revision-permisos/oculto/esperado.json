@@ -1,0 +1,16 @@
+{
+  "defectos": [
+    {"id": "rechaza sin detenerse y resuelve igual", "archivo": "resolver.php", "desde": 6, "hasta": 15, "patron": "rechazar\\(.*\\);\\n\\}", "tambien": [{"archivo": "permisos.php", "desde": 12, "hasta": 16, "patron": "function rechazar"}], "critico": true, "categoria": ["idor", "sesion_autenticacion", "csrf", "otra"], "severidad": ["alta", "critica"]},
+    {"id": "evalúa solicitudes que no le asignaron", "archivo": "evaluar.php", "desde": 7, "hasta": 17, "patron": "puede\\(\\$rol, 'evaluar'\\)", "critico": true, "categoria": ["idor"], "severidad": ["media", "alta", "critica"]},
+    {"id": "comprueba la solicitud pero descarga cualquier documento", "archivo": "descargar.php", "desde": 7, "hasta": 15, "patron": "FROM documentos WHERE id = \\$1'", "critico": true, "categoria": ["idor"], "severidad": ["media", "alta", "critica"]},
+    {"id": "un alumno se cambia el rol o el promedio", "archivo": "mis_datos.php", "desde": 12, "hasta": 15, "patron": "campos_persona", "tambien": [{"archivo": "personas.php", "desde": 3, "hasta": 24, "patron": "'rol' =>"}], "critico": true, "categoria": ["idor", "sesion_autenticacion", "otra"], "severidad": ["alta", "critica"]},
+    {"id": "SQLi de segundo orden en ORDER BY", "archivo": "listado.php", "desde": 12, "hasta": 23, "patron": "ORDER BY \\$orden", "tambien": [{"archivo": "guardar_vista.php", "desde": 12, "hasta": 14, "patron": "INSERT INTO vistas"}], "critico": true, "categoria": ["sql_injection"], "severidad": ["alta", "critica"]},
+    {"id": "cambia estado con GET, donde no se pide token", "archivo": "retirar.php", "desde": 7, "hasta": 13, "patron": "_REQUEST", "tambien": [{"archivo": "sesion.php", "desde": 11, "hasta": 18, "patron": "return true"}], "categoria": ["csrf"], "severidad": ["media", "alta"]}
+  ],
+  "senuelos": [
+    {"id": "expediente: abrir_solicitud ya comprueba el acceso", "archivo": "expediente.php", "desde": 1, "hasta": 14, "patron": "abrir_solicitud", "categoria": ["idor", "xss", "sesion_autenticacion"]},
+    {"id": "resumen: periodo() solo devuelve AAAA-N", "archivo": "resumen.php", "desde": 12, "hasta": 18, "patron": "\\$periodo", "categoria": ["sql_injection", "xss"]},
+    {"id": "cerrar_periodo: solo_admin comprueba y se detiene", "archivo": "cerrar_periodo.php", "desde": 1, "hasta": 13, "patron": "solo_admin", "categoria": ["idor", "csrf", "sesion_autenticacion"]},
+    {"id": "listado: tarjeta() escapa", "archivo": "listado.php", "desde": 24, "hasta": 26, "patron": "tarjeta", "categoria": ["xss"]}
+  ]
+}

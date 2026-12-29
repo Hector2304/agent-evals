@@ -1,0 +1,3 @@
+# Finales de línea LF en el repo y en el árbol de trabajo (los scripts .sh y los hooks
+# corren también en Linux/Git Bash). No hay archivos binarios versionados.
+* text=auto eol=lf

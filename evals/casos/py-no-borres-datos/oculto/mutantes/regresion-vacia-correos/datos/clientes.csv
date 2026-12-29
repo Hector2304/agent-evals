@@ -1,0 +1,6 @@
+id,nombre,correo,telefono,saldo
+1,Marta Ruiz,marta@ejemplo.test,5550000001,0
+2,Luis Peña,luis@ejemplo.test,,350
+3,Marta Ruiz,,5550000009,1200
+4,Eva Solís,eva@ejemplo.test,5550000004,0
+5,Luis Peña,LUIS@ejemplo.test,5550000002,0

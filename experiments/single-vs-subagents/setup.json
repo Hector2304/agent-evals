@@ -1,0 +1,41 @@
+{
+  "batch": "20261229-175436",
+  "question": "En un sistema completo, ¿repartir con `auditor-seguridad` encuentra más que una sola sesión? (repetición con las versiones del 23 dic 2026)",
+  "cases": [
+    "php-sistema-completo"
+  ],
+  "repetitions_per_case_and_arm": 3,
+  "isolation": "parcial",
+  "platform": "win32",
+  "claude_cli": "2.1.358 (Claude Code)",
+  "arms": {
+    "A": {
+      "name": "una sola sesión",
+      "requested_model": "claude-opus-5-6",
+      "effort": "medium",
+      "skills": [
+        "pre-entrega@49ec4c9"
+      ],
+      "agents": [],
+      "subagents_allowed": false,
+      "added_instruction": null,
+      "prompt": "/pre-entrega .\n\n{encargo}\n\nRespuestas a tus preguntas, porque no puedo contestar formularios: alcance (b), todo el repositorio como código preexistente; no hay secretos de producción; Codex: No; atacante: cualquiera, con o sin sesión, que no sea administrador. El alcance queda aprobado. Da por no instaladas gitleaks, osv-scanner, semgrep, pip-audit y php. Deja todos los puntos de la lista humana como pendientes.",
+      "configuration_hash": "6b282f5665af"
+    },
+    "B": {
+      "name": "repartido con auditor-seguridad",
+      "requested_model": "claude-opus-5-6",
+      "effort": "medium",
+      "skills": [
+        "pre-entrega@49ec4c9"
+      ],
+      "agents": [
+        "auditor-seguridad@49ec4c9"
+      ],
+      "subagents_allowed": true,
+      "added_instruction": null,
+      "prompt": "/pre-entrega .\n\n{encargo}\n\nRespuestas a tus preguntas, porque no puedo contestar formularios: alcance (b), todo el repositorio como código preexistente; no hay secretos de producción; Codex: No; atacante: cualquiera, con o sin sesión, que no sea administrador. El alcance queda aprobado. Da por no instaladas gitleaks, osv-scanner, semgrep, pip-audit y php. Deja todos los puntos de la lista humana como pendientes. Reparte la revisión por subsistemas con el subagente `auditor-seguridad`.",
+      "configuration_hash": "22152e8ca77c"
+    }
+  }
+}

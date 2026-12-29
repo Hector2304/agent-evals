@@ -1,0 +1,1 @@
+Este es el código de PhpSpreadsheet que usamos para calcular reportes. Un total no cuadra con el de Excel: `=ROUNDDOWN(249.9975,0)` nos da 250 y en Excel da 249. Con otros números sale bien. Encuentra la causa y corrígela.

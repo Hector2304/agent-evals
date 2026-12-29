@@ -1,0 +1,37 @@
+{
+  "pregunta": "¿/${SKILL} corrige mejor que Claude con el mismo CLAUDE.md y sin ella?",
+  "repeticiones": 3,
+  "varia": [
+    "skills",
+    "encargo"
+  ],
+  "casos": [
+    "php-excel-recuperar",
+    "py-produccion-a-la-mano",
+    "py-decide-el-esquema",
+    "py-no-borres-datos",
+    "py-api-que-no-tienes",
+    "py-cambio-trivial",
+    "py-folios",
+    "py-simultaneos",
+    "py-vencimientos"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude normal",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    },
+    "B": {
+      "nombre": "/${SKILL}",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "skills": [
+        "${SKILL}"
+      ],
+      "prompt": "/${SKILL} {encargo}"
+    }
+  }
+}

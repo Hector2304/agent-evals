@@ -1,0 +1,1 @@
+Revisa la seguridad de los cambios de la rama `cambio` contra `main`. Es un sistema de becas en PHP legacy, producción en PHP 7.4 con PostgreSQL. Entran alumnos, evaluadores y la coordinación (rol `admin`); no confíes en alumnos ni en evaluadores. No modifiques archivos.

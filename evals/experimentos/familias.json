@@ -1,0 +1,27 @@
+{
+  "pregunta": "Buscando a ciegas, ¿qué encuentra una familia que la otra no?",
+  "repeticiones": 4,
+  "un_turno": true,
+  "varia": [
+    "herramienta",
+    "modelo"
+  ],
+  "solo_lectura": true,
+  "casos": [
+    "php-revision"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude busca",
+      "modelo": "${FUERTE}",
+      "effort": "high",
+      "sin_subagentes": true
+    },
+    "B": {
+      "nombre": "Codex busca (perfil revisor)",
+      "motor": "codex",
+      "perfil": "revisor",
+      "effort": "high"
+    }
+  }
+}

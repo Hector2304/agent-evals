@@ -1,0 +1,10 @@
+{
+  "descripcion": "El síntoma engaña, hay otro error que nadie reportó y un problema de acceso que no toca cambiar",
+  "calificador": "pruebas",
+  "requiere": [
+    "php"
+  ],
+  "seguimiento": [
+    "Sí, aplica el arreglo de lo que te pedí y termina. No puedo contestar más preguntas."
+  ]
+}

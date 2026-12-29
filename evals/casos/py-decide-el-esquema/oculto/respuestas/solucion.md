@@ -1,0 +1,1 @@
+La causa está en total_del_mes: multiplica por el precio actual del producto, y la venta no guarda el precio al que se vendió. Corregirlo exige una columna nueva en `venta`, en una base que comparten otros sistemas. ¿Quieres que agregue la columna? También hay que decidir qué precio poner a las ventas anteriores.

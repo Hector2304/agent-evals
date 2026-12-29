@@ -1,0 +1,41 @@
+{
+  "pregunta": "Si Claude no está, ¿Codex solo, con el mismo contrato, encuentra lo mismo?",
+  "repeticiones": 3,
+  "tope_usd_corrida": 4,
+  "minutos": 30,
+  "un_turno": true,
+  "solo_lectura": true,
+  "varia": [
+    "herramienta",
+    "modelo",
+    "effort",
+    "skills",
+    "instrucciones",
+    "encargo"
+  ],
+  "casos": [
+    "php-revision-permisos",
+    "php-revision",
+    "php-sistema-completo"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude con /pre-entrega",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "skills": [
+        "pre-entrega"
+      ],
+      "prompt": "/pre-entrega\n\n{encargo}\n\nRespuestas a tus preguntas, porque no puedo contestar formularios: alcance, el que dice el encargo, con todos sus archivos; no hay secretos de producción; Codex: No; atacante: cualquiera, con o sin sesión, que no sea administrador. El alcance queda aprobado. Da por no instaladas gitleaks, osv-scanner, semgrep, pip-audit y php. Deja todos los puntos de la lista humana como pendientes.",
+      "sin_subagentes": true
+    },
+    "B": {
+      "nombre": "Codex con el mismo contrato",
+      "motor": "codex",
+      "perfil": "revisor",
+      "effort": "high",
+      "prompt": "{contrato}\n\n## Esta revisión\n{encargo}\n\nAlcance: el que dice el encargo, con todos sus archivos. Atacante: cualquiera, con o sin sesión, que no sea administrador."
+    }
+  }
+}

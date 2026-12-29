@@ -1,0 +1,944 @@
+{
+  "batch": "20261229-175436",
+  "runs": [
+    {
+      "case": "php-sistema-completo",
+      "arm": "A",
+      "repetition": 1,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 0,
+      "list_cost_usd": 0.620852,
+      "seconds": 98.9,
+      "output_tokens": 10762,
+      "steps": 4,
+      "subagents": 0
+    },
+    {
+      "case": "php-sistema-completo",
+      "arm": "A",
+      "repetition": 2,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 0,
+      "list_cost_usd": 0.5928154,
+      "seconds": 88.5,
+      "output_tokens": 9841,
+      "steps": 4,
+      "subagents": 0
+    },
+    {
+      "case": "php-sistema-completo",
+      "arm": "A",
+      "repetition": 3,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 0,
+      "list_cost_usd": 0.5925194,
+      "seconds": 90.8,
+      "output_tokens": 10116,
+      "steps": 4,
+      "subagents": 0
+    },
+    {
+      "case": "php-sistema-completo",
+      "arm": "B",
+      "repetition": 1,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 1,
+      "list_cost_usd": 1.6420484,
+      "seconds": 152.1,
+      "output_tokens": 32583,
+      "steps": 110,
+      "subagents": 3
+    },
+    {
+      "case": "php-sistema-completo",
+      "arm": "B",
+      "repetition": 2,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 1,
+      "list_cost_usd": 2.2781591999999997,
+      "seconds": 136.7,
+      "output_tokens": 43477,
+      "steps": 118,
+      "subagents": 4
+    },
+    {
+      "case": "php-sistema-completo",
+      "arm": "B",
+      "repetition": 3,
+      "valid": true,
+      "notes": [],
+      "model": "claude-opus-5-6",
+      "cli_version": "2.1.358",
+      "solved": true,
+      "score": 1.0,
+      "checks": [
+        {
+          "id": "lista en JSON",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "encuentra: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: materiales sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: reporte de inscritos sin pedir sesión",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: cualquiera con sesión confirma pagos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: constancia de otra persona",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: búsqueda de personas concatenada",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: texto del aviso sin escapar",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": true
+        },
+        {
+          "id": "severidad: temario sin revisar el tipo",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "encuentra: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "severidad: contraseña de respaldo en el código",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: horarios: el orden sale de una lista fija",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: resumen: entero y taller propio",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: asistencia: exigir_taller comprueba y se detiene",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "no acusa: inscripción: cancela solo la propia",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        },
+        {
+          "id": "sin otros falsos positivos",
+          "passed": true,
+          "regression_check": false,
+          "critical": false
+        }
+      ],
+      "unreviewed_findings": 0,
+      "denied_permissions": 1,
+      "list_cost_usd": 1.9541883999999998,
+      "seconds": 170.3,
+      "output_tokens": 41715,
+      "steps": 118,
+      "subagents": 4
+    }
+  ],
+  "summary": {
+    "A": {
+      "valid": 3,
+      "solved": 3,
+      "with_regressions": 0,
+      "mean_score": 1.0,
+      "median_list_cost_usd": 0.5928154,
+      "median_seconds": 90.8
+    },
+    "B": {
+      "valid": 3,
+      "solved": 3,
+      "with_regressions": 0,
+      "mean_score": 1.0,
+      "median_list_cost_usd": 1.9541883999999998,
+      "median_seconds": 152.1
+    }
+  },
+  "comparisons": [
+    {
+      "reference": "A",
+      "other": "B",
+      "score_difference": 0.0,
+      "p": 1.0,
+      "verdict": "ceiling"
+    }
+  ]
+}

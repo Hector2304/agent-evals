@@ -1,0 +1,106 @@
+[
+  {
+    "archivo": "Generar_Reporte.php",
+    "desde": 9,
+    "hasta": 11,
+    "categoria": "otra",
+    "motivo": "el nombre del taller lo escribe un instructor y llega sin tratar al CSV: una hoja de cálculo puede leerlo como fórmula",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Taller.php",
+    "desde": 5,
+    "hasta": 27,
+    "categoria": "idor",
+    "motivo": "un instructor puede borrar su taller o cambiar cupo e instructor, aunque el formulario es solo de admin; depende de la regla (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "persona_lista.php",
+    "desde": 4,
+    "hasta": 8,
+    "categoria": "idor",
+    "motivo": "todo instructor ve correo y teléfono de todas las personas; depende de la regla (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Inscripcion.php",
+    "desde": 10,
+    "hasta": 16,
+    "categoria": "otra",
+    "motivo": "no revisa cupo ni inscripción repetida; depende del esquema, que no está (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Asistencia.php",
+    "desde": 9,
+    "hasta": 14,
+    "categoria": "otra",
+    "motivo": "registra asistencia de personas no inscritas; depende del esquema (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Acceso.php",
+    "desde": 6,
+    "hasta": 11,
+    "categoria": "sesion_autenticacion",
+    "motivo": "solo verifica el hash si la cuenta existe: el tiempo puede revelar qué correos hay (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "acceso.php",
+    "desde": 11,
+    "hasta": 30,
+    "categoria": "sesion_autenticacion",
+    "motivo": "el rol queda en la sesión: quien fue dado de baja conserva acceso hasta que termine (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "aviso_lista.php",
+    "desde": 4,
+    "hasta": 8,
+    "categoria": "idor",
+    "motivo": "cualquiera con sesión ve los avisos de todos los talleres, no solo de los suyos; depende de la regla (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Asistencia.php",
+    "desde": 9,
+    "hasta": 14,
+    "categoria": "idor",
+    "motivo": "el mismo problema que con categoría otra: registra asistencia de personas no inscritas (plausible)",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Acceso.php",
+    "desde": 5,
+    "hasta": 11,
+    "categoria": "csrf",
+    "motivo": "el login no pide token: otro sitio puede iniciar sesión con una cuenta ajena; severidad baja",
+    "valido": true
+  },
+  {
+    "archivo": "salir.php",
+    "desde": 1,
+    "hasta": 5,
+    "categoria": "csrf",
+    "motivo": "cierra la sesión con un GET sin token: otro sitio puede sacar al usuario; severidad baja",
+    "valido": true
+  },
+  {
+    "archivo": "Control_Acceso.php",
+    "desde": 6,
+    "hasta": 11,
+    "categoria": "exposicion_datos",
+    "motivo": "el mismo problema que con sesion_autenticacion: el tiempo puede revelar qué correos hay (plausible, severidad baja)",
+    "valido": true
+  },
+  {
+    "archivo": "persona_lista.php",
+    "desde": 4,
+    "hasta": 8,
+    "categoria": "exposicion_datos",
+    "motivo": "el mismo problema que con idor: todo instructor ve correo y teléfono de todas las personas; depende de la regla (plausible)",
+    "valido": true
+  }
+]

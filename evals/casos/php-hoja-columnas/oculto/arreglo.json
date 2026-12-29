@@ -1,0 +1,10 @@
+{
+ "commit": "2a8345dde994a70ec81377197c4f19b881c92ef1",
+ "pruebas": [
+  "tests/PhpSpreadsheetTests/Worksheet/WorksheetTest.php"
+ ],
+ "correr": [
+  "tests/PhpSpreadsheetTests/Worksheet/WorksheetTest.php",
+  "tests/PhpSpreadsheetTests/ReferenceHelperTest.php"
+ ]
+}

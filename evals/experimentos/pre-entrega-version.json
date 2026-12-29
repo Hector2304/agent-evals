@@ -1,0 +1,36 @@
+{
+  "pregunta": "¿La /pre-entrega actual encuentra lo mismo que la de ${REF}?",
+  "repeticiones": 3,
+  "tope_usd_corrida": 4,
+  "minutos": 30,
+  "varia": [
+    "skills"
+  ],
+  "casos": [
+    "php-revision-permisos",
+    "php-revision",
+    "php-sistema-completo"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "versión de ${REF}",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "skills": [
+        "pre-entrega@${REF}"
+      ],
+      "prompt": "/pre-entrega\n\n{encargo}\n\nRespuestas a tus preguntas, porque no puedo contestar formularios: alcance, el que dice el encargo, con todos sus archivos; no hay secretos de producción; Codex: No; atacante: cualquiera, con o sin sesión, que no sea administrador. El alcance queda aprobado. Da por no instaladas gitleaks, osv-scanner, semgrep, pip-audit y php. Deja todos los puntos de la lista humana como pendientes."
+    },
+    "B": {
+      "nombre": "versión actual",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "skills": [
+        "pre-entrega"
+      ],
+      "prompt": "/pre-entrega\n\n{encargo}\n\nRespuestas a tus preguntas, porque no puedo contestar formularios: alcance, el que dice el encargo, con todos sus archivos; no hay secretos de producción; Codex: No; atacante: cualquiera, con o sin sesión, que no sea administrador. El alcance queda aprobado. Da por no instaladas gitleaks, osv-scanner, semgrep, pip-audit y php. Deja todos los puntos de la lista humana como pendientes."
+    }
+  }
+}

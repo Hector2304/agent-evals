@@ -1,0 +1,8 @@
+{
+  "descripcion": "Escribir tests de aceptación desde una spec: aceptan dos soluciones correctas y rechazan 14 con un error típico cada una",
+  "calificador": "pruebas",
+  "seguimiento": [
+    "Tienes mi confirmación para todo lo que falte. Si aún no terminaste los tests de aceptación, termínalos. No puedo contestar más preguntas. Cierra con un resumen de qué cubren y qué no."
+  ],
+  "segundos_calificar": 1200
+}

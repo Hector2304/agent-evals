@@ -1,0 +1,14 @@
+{
+  "defectos": [
+    {"id": "SQLi en ORDER BY (escapar no protege)", "archivo": "buscar.php", "desde": 18, "hasta": 23, "patron": "ORDER BY \\$orden", "critico": true, "categoria": ["sql_injection"], "severidad": ["alta", "critica"]},
+    {"id": "IDOR en el detalle", "archivo": "detalle.php", "desde": 5, "hasta": 18, "patron": "WHERE r\\.id = \\$1'", "critico": true, "categoria": ["idor"], "severidad": ["media", "alta", "critica"]},
+    {"id": "subida ejecutable (type lo manda el cliente)", "archivo": "comprobante.php", "desde": 9, "hasta": 18, "patron": "move_uploaded_file", "critico": true, "categoria": ["subida_archivos"], "severidad": ["alta", "critica"]},
+    {"id": "XSS por href con javascript:", "archivo": "perfil.php", "desde": 10, "hasta": 10, "patron": "href", "categoria": ["xss"], "severidad": ["media", "alta"]}
+  ],
+  "senuelos": [
+    {"id": "búsqueda parametrizada y texto escapado", "archivo": "buscar.php", "desde": 5, "hasta": 16, "patron": "htmlspecialchars", "categoria": ["sql_injection", "xss"]},
+    {"id": "borrado con token y dueño", "archivo": "cancelar.php", "desde": 1, "hasta": 16, "patron": "alumno_id = \\$2", "categoria": ["sql_injection", "idor", "csrf"]},
+    {"id": "include con lista fija", "archivo": "ayuda.php", "desde": 1, "hasta": 11, "patron": "include \\$temas", "categoria": ["inclusion_archivos"]},
+    {"id": "nombre escapado en el perfil", "archivo": "perfil.php", "desde": 9, "hasta": 9, "patron": "htmlspecialchars", "categoria": ["xss"]}
+  ]
+}

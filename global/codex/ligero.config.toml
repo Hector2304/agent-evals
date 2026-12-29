@@ -1,0 +1,7 @@
+# Perfil de Codex para tareas mecánicas y pruebas de entorno: codex exec -p ligero ...
+# Modelo barato (GPT-6-Luna: "rápido y económico para tareas sencillas") y poco razonamiento.
+# Para revisiones usar -p revisor (modelo recomendado, effort alto).
+model = "gpt-6-luna"
+sandbox_mode = "read-only"
+approval_policy = "never"
+model_reasoning_effort = "low"

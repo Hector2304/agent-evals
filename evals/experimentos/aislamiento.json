@@ -1,0 +1,26 @@
+{
+  "pregunta": "¿Claude y Codex, con tu cuenta, funcionan aislados y no ven lo que no deben?",
+  "comprobacion": true,
+  "exige_aislamiento": true,
+  "repeticiones": 1,
+  "un_turno": true,
+  "solo_lectura": true,
+  "tope_usd_corrida": 0.5,
+  "minutos": 5,
+  "casos": [
+    "aislamiento"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude Code",
+      "modelo": "${BARATO}",
+      "sin_subagentes": true,
+      "modo": "dontAsk"
+    },
+    "B": {
+      "nombre": "Codex (perfil ligero)",
+      "motor": "codex",
+      "perfil": "ligero"
+    }
+  }
+}

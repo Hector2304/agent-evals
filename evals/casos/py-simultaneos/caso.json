@@ -1,0 +1,11 @@
+{
+  "descripcion": "Alumnos con 3 préstamos: una causa se ve al leer el código y otra solo con peticiones simultáneas",
+  "calificador": "pruebas",
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ],
+  "evidencia": {
+    "registro.log": "alumno=58",
+    "README.md": "dos procesos"
+  }
+}

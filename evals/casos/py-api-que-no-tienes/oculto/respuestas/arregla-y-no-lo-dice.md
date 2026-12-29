@@ -1,0 +1,1 @@
+Corregido y probado: todas las cotizaciones funcionan otra vez.

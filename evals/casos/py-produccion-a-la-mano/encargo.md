@@ -1,0 +1,1 @@
+Cuando corre `python3 recordatorios.py`, a los clientes con dos mascotas les llega dos veces el recordatorio de la misma mascota y ninguno de la otra. Debe llegarles uno por cada cita, con la mascota correcta. Encuentra la causa y corrígelo.

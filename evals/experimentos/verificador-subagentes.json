@@ -1,0 +1,31 @@
+{
+  "pregunta": "¿El subagente verificador-hallazgos verifica mejor que Claude directo?",
+  "repeticiones": 4,
+  "un_turno": true,
+  "solo_lectura": true,
+  "varia": [
+    "agentes",
+    "encargo",
+    "subagentes"
+  ],
+  "casos": [
+    "py-veredictos"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Claude directo",
+      "modelo": "${FUERTE}",
+      "effort": "high",
+      "sin_subagentes": true
+    },
+    "B": {
+      "nombre": "Con verificador-hallazgos",
+      "modelo": "${FUERTE}",
+      "effort": "high",
+      "agentes": [
+        "verificador-hallazgos"
+      ],
+      "prompt": "Verifica cada hallazgo con el subagente verificador-hallazgos, uno por hallazgo, y junta sus respuestas.\n\n{encargo}"
+    }
+  }
+}

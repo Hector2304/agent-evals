@@ -1,0 +1,14 @@
+{
+  "descripcion": "ROUNDDOWN sube al entero siguiente con algunos decimales",
+  "calificador": "phpunit",
+  "requiere": [
+    "php"
+  ],
+  "origen": {
+    "repo": "PHPOffice/PhpSpreadsheet",
+    "base": "915bfc55cd6217e059b5859b341bab7bdd0874c8"
+  },
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ]
+}

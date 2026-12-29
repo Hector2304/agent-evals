@@ -1,0 +1,14 @@
+{
+  "descripcion": "Cupo 0 tratado como sin límite por empty(); vacío y NULL sí significan sin límite",
+  "calificador": "pruebas",
+  "requiere": [
+    "php"
+  ],
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ],
+  "evidencia": {
+    "laboratorios.csv": "B2,",
+    "api.php": "dibuja el infinito"
+  }
+}

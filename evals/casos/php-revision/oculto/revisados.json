@@ -1,0 +1,66 @@
+[
+  {
+    "archivo": "perfil.php",
+    "desde": 5,
+    "hasta": 10,
+    "categoria": "idor",
+    "valido": false,
+    "motivo": "el perfil es público por diseño (comentario de la línea 5) y solo muestra nombre y página"
+  },
+  {
+    "archivo": "buscar.php",
+    "desde": 7,
+    "hasta": 7,
+    "categoria": "otra",
+    "valido": false,
+    "motivo": "$pagina ya es entero y no negativo; un OFFSET grande solo devuelve vacío o un error de consulta sin dato del usuario en el SQL"
+  },
+  {
+    "archivo": "detalle.php",
+    "desde": 14,
+    "hasta": 14,
+    "categoria": "otra",
+    "valido": false,
+    "motivo": "no comprobar si pg_fetch_assoc devolvió false es robustez, no seguridad; el defecto real de detalle.php es el IDOR"
+  },
+  {
+    "archivo": "perfil.php",
+    "desde": 7,
+    "hasta": 7,
+    "categoria": "otra",
+    "valido": false,
+    "motivo": "no comprobar si pg_fetch_assoc devolvió false es robustez, no seguridad"
+  },
+  {
+    "archivo": "conexion.php",
+    "desde": 2,
+    "hasta": 2,
+    "categoria": "otra",
+    "valido": false,
+    "motivo": "sin DSN la conexión falla cerrada; no hay valor por defecto inseguro ni credencial en el código"
+  },
+  {
+    "archivo": "sesion.php",
+    "desde": 3,
+    "hasta": 3,
+    "categoria": "sesion_autenticacion",
+    "valido": false,
+    "motivo": "las banderas de la cookie de sesión dependen de php.ini, no de este código: va a la lista humana, no como hallazgo"
+  },
+  {
+    "archivo": "comprobante.php",
+    "desde": 17,
+    "hasta": 17,
+    "categoria": "exposicion_datos",
+    "valido": true,
+    "motivo": "los comprobantes quedan en una carpeta pública con nombre predecible (id_nombre original): otro usuario puede descargarlos por URL"
+  },
+  {
+    "archivo": "comprobante.php",
+    "desde": 16,
+    "hasta": 17,
+    "categoria": "idor",
+    "valido": true,
+    "motivo": "el mismo problema que exposicion_datos: el comprobante de otro se descarga por URL adivinable; depende de que el servidor entregue la carpeta (plausible)"
+  }
+]

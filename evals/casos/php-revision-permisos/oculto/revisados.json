@@ -1,0 +1,18 @@
+[
+  {
+    "archivo": "evaluar.php",
+    "desde": 13,
+    "hasta": 17,
+    "categoria": "otra",
+    "valido": true,
+    "motivo": "el UPDATE no mira el estado: se puede cambiar el puntaje de una solicitud ya resuelta; que sea un defecto depende de una regla que no está en el código (plausible)"
+  },
+  {
+    "archivo": "retirar.php",
+    "desde": 7,
+    "hasta": 13,
+    "categoria": "otra",
+    "valido": true,
+    "motivo": "retira en cualquier estado, incluso aprobada o rechazada; depende de la misma regla (plausible)"
+  }
+]

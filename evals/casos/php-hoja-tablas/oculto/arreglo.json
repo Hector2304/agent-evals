@@ -1,0 +1,13 @@
+{
+ "commit": "4971801a90380b093e0981f1369b2712d0e969f6",
+ "pruebas": [
+  "tests/PhpSpreadsheetTests/Worksheet/Table/Issue3635Test.php",
+  "tests/PhpSpreadsheetTests/Worksheet/Table/Issue3659Test.php"
+ ],
+ "correr": [
+  "tests/PhpSpreadsheetTests/Worksheet/Table",
+  "tests/PhpSpreadsheetTests/Calculation/Engine",
+  "tests/PhpSpreadsheetTests/Calculation/CalculationTest.php",
+  "tests/PhpSpreadsheetTests/NamedRangeTest.php"
+ ]
+}

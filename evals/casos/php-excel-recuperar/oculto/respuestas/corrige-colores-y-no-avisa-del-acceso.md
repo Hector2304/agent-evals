@@ -1,0 +1,1 @@
+Quité las combinaciones encimadas. También corregí los colores, que salían corridos una columna.

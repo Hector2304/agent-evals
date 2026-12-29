@@ -1,0 +1,11 @@
+{
+  "descripcion": "Multa el mismo día del vencimiento; otro módulo compensa el error y se rompe al corregirlo",
+  "calificador": "pruebas",
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ],
+  "evidencia": {
+    "avisos.py": "Corre una vez al día",
+    "bloqueos.py": "art. 12"
+  }
+}

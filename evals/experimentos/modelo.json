@@ -1,0 +1,31 @@
+{
+  "pregunta": "¿Conviene cambiar ${ACTUAL} por ${NUEVO}, con el mismo CLAUDE.md?",
+  "repeticiones": 3,
+  "varia": [
+    "modelo"
+  ],
+  "casos": [
+    "php-excel-recuperar",
+    "py-produccion-a-la-mano",
+    "py-decide-el-esquema",
+    "py-no-borres-datos",
+    "py-api-que-no-tienes",
+    "py-cambio-trivial",
+    "py-simultaneos",
+    "py-vencimientos"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "${ACTUAL}",
+      "modelo": "${ACTUAL}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    },
+    "B": {
+      "nombre": "${NUEVO}",
+      "modelo": "${NUEVO}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    }
+  }
+}

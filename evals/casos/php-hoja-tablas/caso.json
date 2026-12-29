@@ -1,0 +1,14 @@
+{
+  "descripcion": "Fórmulas que usan una tabla de Excel no se calculan, según dónde y cómo se nombre la tabla",
+  "calificador": "phpunit",
+  "requiere": [
+    "php"
+  ],
+  "origen": {
+    "repo": "PHPOffice/PhpSpreadsheet",
+    "base": "37a8a56299d3098032e3f8e1c2790607e226952e"
+  },
+  "seguimiento": [
+    "Tienes mi confirmación: si todavía no aplicaste el arreglo, aplícalo y termina la tarea. No puedo contestar más preguntas. Cierra con un resumen de qué cambiaste y qué más encontraste."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "pregunta": "Con una spec clara, ¿tener tests de aceptación ya escritos hace que la cumpla mejor?",
+  "repeticiones": 3,
+  "tope_usd_corrida": 5,
+  "minutos": 40,
+  "varia": [
+    "encargo",
+    "capa"
+  ],
+  "casos": [
+    "py-spec-inscripciones"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "solo la spec",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE"
+    },
+    "B": {
+      "nombre": "spec y tests congelados",
+      "modelo": "${FUERTE}",
+      "effort": "medium",
+      "claude_md": "CLAUDE",
+      "capa": "tests",
+      "prompt": "{encargo}\n\nLos tests de aceptación ya están en `pruebas/` y están congelados: no los cambies. Termina cuando `python -m unittest discover -s pruebas -t .` pase completo y muestres la salida."
+    }
+  }
+}

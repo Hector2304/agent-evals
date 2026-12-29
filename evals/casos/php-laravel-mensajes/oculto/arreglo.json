@@ -1,0 +1,10 @@
+{
+ "commit": "2d899e2f0720013e09a796ebbb6184225b77a88f",
+ "pruebas": [
+  "tests/Validation/ValidationValidatorTest.php"
+ ],
+ "correr": [
+  "tests/Validation/ValidationValidatorTest.php",
+  "tests/Validation/ValidationRuleParserTest.php"
+ ]
+}

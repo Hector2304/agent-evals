@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Qué casos externos no resuelve el modelo sin ninguna skill?",
+  "repeticiones": 1,
+  "tope_usd_corrida": 4,
+  "minutos": 30,
+  "varia": [
+    "modelo"
+  ],
+  "casos": [
+    "php-hoja-tablas",
+    "php-hoja-redondeo",
+    "php-hoja-columnas",
+    "php-fechas-intervalo",
+    "php-laravel-mensajes"
+  ],
+  "brazos": {
+    "A": {
+      "nombre": "Opus sin skill",
+      "modelo": "${FUERTE}",
+      "effort": "medium"
+    },
+    "B": {
+      "nombre": "Sonnet sin skill",
+      "modelo": "${MENOR}",
+      "effort": "medium"
+    }
+  }
+}
